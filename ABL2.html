@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -45,7 +46,15 @@
         .card {
             background-color: white;
             padding: 15px;
-            width: 200px;
+            width: 220px;
+            border-radius: 8px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 5px;
         }
 
         button {
@@ -53,6 +62,11 @@
             color: white;
             padding: 8px;
             border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: blue;
         }
 
         footer {
@@ -60,6 +74,17 @@
             color: white;
             text-align: center;
             padding: 10px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .card {
+                width: 90%;
+            }
         }
     </style>
 </head>
@@ -89,6 +114,7 @@
     <div class="container">
 
         <div class="card">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=500" alt="Cultural Fest">
             <h3>Cultural Fest</h3>
             <p>Dance and Music</p>
             <p>Date: 15 January</p>
@@ -96,6 +122,7 @@
         </div>
 
         <div class="card">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=500" alt="Technical Fest">
             <h3>Technical Fest</h3>
             <p>Coding Competitions</p>
             <p>Date: 20 January</p>
@@ -103,6 +130,7 @@
         </div>
 
         <div class="card">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=500" alt="Sports Meet">
             <h3>Sports Meet</h3>
             <p>Games and Activities</p>
             <p>Date: 25 January</p>
@@ -114,8 +142,10 @@
 
 <section id="about">
     <h2>About Us</h2>
-    <p>Our website provides information about
-       college events and activities.</p>
+    <p>
+        Our website provides information about
+        college events and activities.
+    </p>
 </section>
 
 <footer id="contact">
